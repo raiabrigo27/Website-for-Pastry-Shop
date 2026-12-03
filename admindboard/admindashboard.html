@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Admin Dashboard</title>
+  <link rel="icon" type="image/x-icon" href="public/img/iconlogo.png"/>
+  <link href="public/css/bootstrap.css" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Spline+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="public/css/font-awesome.min.css">
+  <link rel="stylesheet" href="public/css/all.min.css">
+  <link rel="stylesheet" href="./public/css/admindashboard.css" />
+</head>
+<body>
+  <div id="index">
+    <div class="wrapper" id="core">
+      <!-- Sidebar -->
+      <aside class="sidebar">
+        <div class="sidebar-header text-center py-3">
+          <img src="./public/img/name.png" alt="Logo" class="img-fluid large-logo" />
+          <img src="./public/img/iconlogo.png" alt="Logo" class="img-fluid small-logo" />
+        </div>
+        <nav class="nav flex-column flex-shrink-0">
+          <!-- Sidebar links preserved as per your request -->
+          <a href="javascript:;" class="nav-link d-flex align-items-center" id="overview">
+            <i class="fa-solid fa-chart-pie"></i>
+            <span class="nav-text">Overview</span>
+          </a>
+          <a href="javascript:;" class="nav-link d-flex align-items-center" id="users">
+            <i class="fa-solid fa-person"></i>
+            <span class="nav-text">Users</span>
+          </a>
+          <a href="javascript:;" class="nav-link d-flex align-items-center" id="sales">
+            <i class="fa-solid fa-chart-line"></i>
+            <span class="nav-text">Sales</span>
+          </a>
+          <a href="javascript:;" class="nav-link d-flex align-items-center" id="products">
+            <i class="fa-solid fa-box-open"></i>
+            <span class="nav-text">Products</span>
+          </a>
+          <a href="javascript:;" class="nav-link d-flex align-items-center" id="orders"> <!-- Sidebar Orders -->
+            <i class="fa-solid fa-clipboard-list"></i>
+            <span class="nav-text">Orders</span>  
+          </a>
+          <a href="javascript:;" class="nav-link d-flex align-items-center" id="manageproducts">
+            <i class="fa-solid fa-database"></i>
+            <span class="nav-text">Manage Products</span>
+          </a>
+        </nav>
+        <div class="logout mt-auto">
+          <a href="logout.php" class="nav-link d-flex align-items-center" id="logout">
+            <i class="fa-solid fa-right-from-bracket"></i>
+            <span class="nav-text">Logout</span>
+          </a>
+        </div>
+      </aside>
+
+      <!-- Main Container -->
+      <div class="main-container" id="main-content">
+        <!-- Date Filter (Right Top Corner) -->
+        <div class="d-flex justify-content-end mb-4">
+          <input type="date" id="date-select" class="date-picker">
+        </div>
+
+        <div class="container">
+          <!-- Top Section -->
+          <div class="row mb-4">
+            <div class="col-md-4">
+              <div class="small-container bg-white shadow p-3">
+                <h5>Sales Quota</h5>
+                <p class="display-6" id="sales-quota">Loading...</p>
+              </div>
+            </div>
+            <div class="col-md-4">
+              <div class="small-container bg-white shadow p-3">
+                <h5>Profits</h5>
+                <p class="display-6" id="profits">Loading...</p>
+              </div>
+            </div>
+            <div class="col-md-4">
+              <div class="small-container bg-white shadow p-3">
+                <h5>Orders</h5>
+                <p class="display-6" id="order">Loading...</p> 
+              </div>
+            </div>
+          </div>
+
+          <!-- Bottom Section -->
+          <div class="row">
+            <div class="col-md-8">
+              <div class="large-container bg-white shadow p-3">
+                <h5>Weekly Sales</h5>
+                <canvas id="weekly-sales-chart" class="w-100"></canvas>
+              </div>
+            </div>
+            <div class="col-md-4">
+              <div class="petite-container bg-white shadow p-3">
+                <h5>Recent Orders</h5>
+                <table class="table table-hover" id="pending-orders-table">
+                  <thead style="background-color: #6f4b18; color: #fffffe; text-align: left;">
+                    <tr>
+                      <th>OrderID</th>
+                      <th>Total</th>
+                      <th>Status</th>
+                    </tr>
+                  </thead>
+                  <tbody style="color: #582f0e;">
+                  </tbody>
+                </table>
+              </div>
+            </div>            
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="public/js/jquery-1.9.1.min.js"></script>
+  <script src="public/js/bootstrap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script>
+    const phpPath = "dashboard.php";
+  </script>
+  <script src="public/js/admindashboard.js"></script>
+</body>
+</html>

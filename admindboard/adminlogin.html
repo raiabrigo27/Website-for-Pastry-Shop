@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Holistic Haven</title>
+    <meta name="description" content="">
+    <meta name="author" content="">
+    <link rel="icon" type="image/x-icon" href="public/img/iconlogo.png">
+    <link href="public/plugins/css/bootstrap.min.css" rel="stylesheet" />
+    <link href="public/css/font-awesome.min.css" rel="stylesheet" />
+    <link rel="stylesheet" href="public/plugins/font-awesome/css/font-awesome.min_2.css">
+    <link href='https://fonts.googleapis.com/css?family=Playfair Display' rel='stylesheet'>
+    <link href="https://fonts.googleapis.com/css2?family=Lora:wght@400;700&display=swap" rel="stylesheet">
+    <link href='https://fonts.googleapis.com/css?family=Raleway' rel='stylesheet'>
+    <link href="public/css/adminlogin.css" rel="stylesheet" />
+  </head>
+
+  <body style="background-image: url('public/img/registration/bgiconn.png');">
+<!-- Error message container -->
+<div id="loginError" class="alert alert-danger" role="alert" style="display: none; position: fixed; top: 0; left: 0; right: 0; z-index: 9999; margin: 0;">
+  <strong>Error!</strong> <span id="errorMessage">Invalid username or password.</span>
+</div>
+
+  
+    
+    <!-------------main container---------------------> 
+    <div class="container d-flex justify-content-center align-items-center min-vh-100">
+      <!-- Error message container placed above the login box -->
+      <div id="error-msg" style="text-align: center; margin-bottom: 20px; color: red;"></div>
+
+      <!-------------------login container---------------->
+      <div class="row border rounded-5 p-0 bg-white shadow box-area">
+        <!--------------------left box-------------------->
+        <div class="col-md-6 left-box p-0" style="background-image: url('public/img/registration/icon.png');">
+        </div>
+
+        <!----------------------right box------------------>
+        <div class="col-md-6 right-box">
+          <div class="row align-items-center">
+            <h1 style="text-align: center; margin-top: 50px;">
+              <b>ADMIN</b>
+            </h1>
+            <p style="text-align: center;">"Access the administrative dashboard to manage orders, products, and customer interactions seamlessly on our pastry website."</p>
+            
+            <!-- Form Page -->
+            <form id="frmLogin" method="POST">
+              <div class="panel-body">
+                <br>
+                <!-- Username input -->
+                <div class="input-group mb-3">
+                  <span class="input-group-text" id="username-addon">
+                    <i class="fa fa-user"></i>
+                  </span>
+                  <input type="text" class="form-control" placeholder="Enter Username" aria-label="Username" aria-describedby="username-addon" id="username" name="username" required>
+                </div>
+                <!-- Error message for username -->
+                <div id="usernamerror" class="text-danger"></div>
+                <!-- Password input -->
+                <div class="input-group mb-3">
+                  <span class="input-group-text" id="password-addon">
+                    <i class="fa fa-lock"></i>
+                  </span>
+                  <input type="password" class="form-control" placeholder="Enter Password" aria-label="Password" aria-describedby="password-addon" id="password" name="password" required>
+                </div>
+                <!-- Error message for password -->
+                <div id="passworderror" class="text-danger"></div>
+                <!-- Remember me and Forgot Password-->
+                <div class="d-flex justify-content-between mb-3">
+                  <div style="display: flex; align-items: center;">
+                    <input type="checkbox" id="rememberMe" name="rememberMe" style="width: 17px; height: 17px;">
+                    <label for="rememberMe" style="font-family: 'Raleway'; margin-left: 5px;">Remember Me</label>
+                  </div>
+                  <div>
+                    <a href="#" style="font-family: 'Raleway'; text-decoration: none; color: #38040e;">
+                      <b>Forgot Password?</b>
+                    </a>
+                  </div>
+                </div>
+                <!-- Submit button -->
+                <div class="d-grid" style="margin-bottom: 10px;">
+                  <input type="hidden" name="action" value="isLogin" />
+                  <button type="submit" class="btn" id="btnLogin" style="font-family: 'Raleway'; color: #ffffff;">Log In</button>
+                </div>
+                <br>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="public/plugins/jquery/jquery-1.9.1.min.js"></script>
+    <script src="public/plugins/bootstrap/js/bootstrap.min.js.js"></script>
+    <script src="public/plugins/jquery-blockui/js/jquery.blockUI.js"></script>
+    <script src="public/plugins/form-validator/jquery.form-validator.min.js"></script>
+    <script src="public/plugins/jquery-blockui/js/jquery.blockUI.js"></script>
+    <script src="login.js"></script>
+    <script type="text/javascript">
+      $(document).ready(function(){
+        Login.init();
+      });
+    </script>
+  </body>
+</html>

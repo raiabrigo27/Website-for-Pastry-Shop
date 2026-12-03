@@ -1,0 +1,182 @@
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Spline+Sans:wght@400;500;600;700&display=swap');
+
+* {
+    font-family: "Spline Sans", sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+.container-fluid {
+    padding: 0px;
+}
+
+table {
+    border-collapse: collapse;
+    width: 100%;
+    margin-top: 2rem;
+    background-color: #6f4b18;
+}
+
+.table-container {
+    height: calc(112vh - 200px);
+    overflow-y: auto;
+    border: 1px solid #ccc;
+    background-color: #fffffe;
+    padding-top: 0;
+}
+
+.table-container table {
+        width: 100%;
+}
+
+
+table td, table th {
+    vertical-align: middle;
+    text-align: center;
+}
+
+thead {
+    text-align: center;
+    font-size: 17px;
+    color: #fffffe;
+    padding: 30px;
+    font-weight: bold;
+}
+
+th, td {
+    padding: 15px;
+    text-align: center;
+    font-size: 17px;
+    border: 1px solid #ddd;
+}
+
+td {
+    padding-bottom: 20px;
+}
+
+td img {
+    width: 80px;
+    height: 80px;
+    border-radius: 5px;
+}
+
+#itemTableBody {
+    background-color: #ffffff;
+}
+
+table tbody tr:nth-child(even) {
+    background-color: #ffffff;
+}
+
+table tbody tr:nth-child(odd) {
+    background-color: #ffffff;
+}
+
+table tbody tr {
+    transition: background-color 0.3s ease;
+}
+
+button {
+    width: 100%;
+    margin-bottom: 5px;
+    padding: 10px 0;
+    border-radius: 4px;
+    color: #ffffff;
+}
+
+button.approve-btn {
+    background-color: #344e41; /* Green for approve button */
+}
+
+button.cancel-btn {
+    background-color: #780000; /* Red for cancel button */
+}
+
+button:hover {
+    opacity: 0.9; /* Slight fade on hover */
+}
+
+.search-transaction {
+    display: flex;
+    align-items: end;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    padding-left: 20px;
+    padding-right: 20px;
+    margin-bottom: 5px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.search-bar {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.search {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.search input {
+    padding: 8px 12px;
+    font-size: 1.5rem;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+.search i {
+    font-size: 1.2rem;
+    color: #333;
+}
+
+.search-bar button {
+    padding: 8px 15px;
+    background-color: #6f4518;
+    color: #fffffe;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 1.5rem;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+</style>
+<body>
+<div class="container-fluid">
+    <div class="search-transaction">
+        <div class="search-bar">     
+            <div class="search">
+                <i class="fa fa-search"></i>
+                <input type="text" id="searchInput" placeholder="Search Products">
+            </div>
+            <button onclick="searchOrders()"><i class="fa fa-search" style="color: #fffffe;"></i> Search</button>
+        </div> 
+    </div>
+
+    <div class="table-container">
+        <table class="table-responsive">
+            <thead>
+                <tr>
+                    <th>Order ID</th>
+                    <th>User ID</th>
+                    <th>Total</th>
+                    <th>Status</th>
+                    <th>Confirm Status</th>
+                </tr>
+            </thead>
+            <tbody id="orderTableBody">
+                <!-- Rows will be dynamically added here -->
+            </tbody>
+        </table>
+    </div>     
+</div>
+
+<script src="public/js/jquery-3.7.1.min.js"></script>
+<script src="public/js/bootstrap.min.js"></script>
+<script src="public/js/orders.js"></script>
+</body>
