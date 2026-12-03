@@ -1,0 +1,532 @@
+/* First CSS Block: General Styles */
+body {
+    background: #ececec;
+    background-size: cover;
+    font-family: "Spline Sans", sans-serif;
+    color: #777;
+    line-height: 1.7;
+}
+
+h1,h2, h3, h4, h5, h6 {
+    font-weight: 600;
+    color: #222;
+}
+
+#pills-tabContent {
+    padding-top: 0;
+}
+
+.container-fluid {
+    display: flex;
+    flex-wrap: wrap;
+    overflow: hidden;
+}
+
+
+a {
+    color: #222;
+    text-decoration: none;
+    transition: all 0.4s;
+}
+
+a:hover {
+    color: #d4a373;
+}
+
+img {
+    width: 100%;
+    height: auto; /* Ensures images maintain aspect ratio */
+}
+
+section {
+    padding-top: 60px; 
+    padding-bottom: 120px;
+}
+
+/* Gender Options */
+.gender-options {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+}
+
+.gender-option {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    width: 32%;
+    padding: 10px 15px;
+    font-size: 1.1rem;
+    cursor: pointer;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    transition: background-color 0.3s ease;
+}
+
+.gender-option:hover {
+    background-color: #f0f0f0;
+}
+
+.gender-option i {
+    margin-right: 10px;
+    font-size: 1.3rem;
+}
+
+.gender-option input {
+    display: none;
+}
+
+.gender-option input:checked + i {
+    color: #007bff;
+}
+
+.gender-option:hover input {
+    outline: none;
+}
+
+#products {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 0;
+    padding-top: 20px; 
+}
+
+#menu .intro-text {
+    text-align: center;
+    margin: 0 auto;
+    max-width: 800px; 
+}
+
+#searchresult {
+    position: absolute;
+    top: 100%; 
+    left: 0;
+    right: 0;
+    background-color: white; 
+    border: 1px solid #ddd; 
+    z-index: 9999; 
+    display: none;
+    max-height: 200px; 
+    overflow-y: auto; 
+}
+
+/* Box Area Styles */
+.box-area {
+    width: 930px;
+}
+
+.left-box, .right-box {
+    border-radius: 30px;
+}
+
+.left-box {
+    overflow: hidden;
+    background-image: url(./photos/icon3.png);
+    background-size: cover;
+    background-position: center;
+}
+
+.right-box h1 {
+    font-family: "Playfair Display";
+    color: #540b0e;
+    font-size: 60px;
+}
+
+.right-box p {
+    font-family: "Lora";
+    color: #6f1d1b;
+}
+
+#btnSignUp {
+    background-color: #936639
+}
+
+.sign-up p {
+    font-family: "Raleway";
+}
+
+#frmLogin {
+    color: #5e0b15;
+}
+
+.right-box {
+    padding-left: 30px;
+    padding-right: 30px;
+}
+
+/* Media Queries */
+@media only screen and (max-width: 1200px) {
+    .box-area {
+        margin: 0 10px;
+    }
+
+    .left-box {
+        min-height: 500px;
+        background-image: url("icon3.png");
+        background-size: cover;
+        background-position: center;
+        border-radius: 30px;
+    }
+
+    .right-box {
+        padding-top: 0;
+    }
+}
+
+@media only screen and (max-width: 900px) {
+    .box-area {
+        margin: 0 10px;
+    }
+
+    .left-box {
+        min-height: 500px;
+        background-image: url(./photos/icon3.png);
+        background-size: cover;
+        background-position: center;
+        border-radius: 30px;
+    }
+
+    .right-box {
+        padding-top: 0;
+    }
+}
+
+@media only screen and (max-width: 600px) {
+    .box-area {
+        margin: 0 10px;
+    }
+
+    .left-box {
+        min-height: 500px;
+        background-image: url(./photos/icon2.png);
+        background-size: cover;
+        background-position: center;
+        border-radius: 30px;
+    }
+
+    .right-box {
+        padding-top: 0;
+    }
+}
+
+/* Second CSS Block: UI and Other Features */
+.shadow-on-hover {
+    transition: all 0.3s;
+}
+
+.shadow-on-hover:hover {
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1);
+}
+
+/* Button Styles */
+.btn {
+    border-radius: 0;
+    padding: 14px 38px;
+}
+
+.btn-brand {
+    color: #fff;
+    font-weight: 500;
+    border-color: #8a5a44;
+    background-color: #8a5a44;
+}
+
+.btn-brand:hover {
+    border-color: #774936;
+    background-color: #774936;
+    color: #fff;
+}
+
+.bg-cover {
+    background-position: center !important;
+    background-size: cover !important;
+    background-repeat: no-repeat !important;
+}
+
+/* Slider Styles */
+.slide-1, .slide-2 {
+    background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5));
+}
+
+.slide-1 {
+    background-image: url(/public/img/cover1.png);
+}
+
+.slide-2 {
+    background-image: url(/public/img/cover2.png);
+}
+
+/* Navbar Active Link */
+.navbar-nav .nav-link.active {
+    color: #d4a373;
+}
+
+/* Features Section */
+#features {
+    background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url(/public/img/cover5.png);
+}
+
+.feature {
+    border: 2px solid rgba(255, 255, 255, 0.2);
+}
+
+.feature .feature-icon {
+    width: 80px;
+    height: 80px;
+    background-color: #936639;
+    color: #fff;
+    font-size: 28px;
+    display: inline-grid;
+    align-content: center;
+    text-align: center;
+}
+
+/* Footer Styles */
+footer {
+    background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), url(/public/img/cover4.png);
+    padding-top: 120px;
+    padding-bottom: 30px;
+}
+
+.footer-top {
+    margin-bottom: 30px;
+}
+
+footer p, footer a {
+    color: rgba(255, 255, 255, 0.75);
+}
+
+footer .social-links a {
+    font-size: 24px;
+    margin-right: 10px;
+}
+
+footer img {
+    max-width: 300px;
+}
+
+.footer-bottom {
+    padding-top: 30px;
+    border-top: 1px solid rgba(255, 255, 255, 0.4);
+}
+
+/* Container Styles for Sidebar and Main Content */
+.container-fluid {
+    display: flex;
+    gap: 30px;
+    margin-top: 10px;
+    margin-bottom: 15px;
+    
+
+}
+
+
+#sidebar {
+    width: 20%;
+    background-color: #936639;
+    padding: 20px;
+    border-right: 2px solid #dee2e6;
+    position: sticky;
+    top: 0;
+    z-index: 1; 
+    margin-left: 15px; 
+    margin-right: 15px;
+    height: 100%;
+}
+.col-md-3, .col-md-9 {
+    display: flex;
+    flex-direction: column;
+}
+
+#sidebar h3 {
+    text-align: center;
+    font-size: 1.5rem;
+    margin-bottom: 20px;
+}
+
+#sidebar .nav-pills {
+    display: flex;
+    flex-direction: column;
+}
+
+#sidebar .nav-link {
+    font-size: 1rem;
+    padding: 10px 15px;
+    text-align: left;
+}
+
+#sidebar .nav-link.active {
+    background-color: #884808;
+}
+
+/* Main Content Styles */
+.main-content {
+    width: 75%;
+    padding: 20px;
+    background-color: #f8f9fa;
+}
+
+/* Responsive Styles */
+@media (max-width: 768px) {
+    .container-fluid {
+        flex-direction: column;
+    }
+
+    #sidebar {
+        width: 100%;
+        margin-bottom: 20px;
+    }
+
+    .main-content {
+        width: 100%;
+    }
+}
+
+#sidebar .nav-item .nav-link {
+    color: #fdfdfd;
+}
+
+#sidebar .nav-item .nav-link.active {
+    color: #ffffff;
+}
+
+#sidebar .nav-item .nav-link:hover {
+    color: #f5f5f5;
+}
+
+
+.menu-item-img-container {
+    position: relative;
+    overflow: hidden; /* Ensures image does not overflow its container */
+}
+
+.menu-item-img-container img {
+    width: 100%; /* Ensures the image takes full width */
+    height: auto;
+    transition: transform 0.3s ease-in-out; /* Smooth transition for scaling */
+}
+
+.menu-item-img-container:hover img {
+    transform: scale(1.1); /* Enlarge the image by 10% on hover */
+}
+
+.order-now-btn {
+    position: absolute;
+    top: 50%; /* Center vertically */
+    left: 50%;
+    transform: translate(-50%, -50%);
+    display: none; /* Hide the button by default */
+    padding: 10px 20px;
+    background-color: rgba(138, 90, 68, 0.7); /* Translucent background color */
+    color: white;
+    border: none;
+    border-radius: 50px;
+    cursor: pointer;
+    transition: background-color 0.3s ease, opacity 0.3s ease;
+    z-index: 10; /* Ensure button is on top of the image */
+    font-weight: bold;
+}
+
+.order-now-btn:hover {
+    background-color: rgba(138, 90, 68, 0.9); /* Slightly less transparent on hover */
+    opacity: 1; /* Full opacity on hover */
+}
+
+.menu-item-img-container:hover .order-now-btn {
+    display: block; /* Show the button when the image container is hovered */
+    opacity: 1; /* Ensure the button is fully visible when hovered */
+}
+
+
+/* Hide the modal by default */
+.popup {
+    display: none; /* Keeps the modal hidden initially */
+    position: fixed; /* Positions the modal at a fixed position on the screen */
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5); /* Semi-transparent background */
+    justify-content: center;
+    align-items: center;
+}
+
+/* Style for the modal content */
+.popup-content {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+    width: 300px;
+}
+
+/* Modal Styling */
+.modal {
+    display: none;
+    position: fixed;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    background-color: rgba(0, 0, 0, 0.5);
+}
+
+.modal-dialog {
+    margin: 10% auto;
+    max-width: 500px;
+}
+
+#orderModal {
+    z-index: 9999 !important;
+}
+
+#cartModal {
+    z-index: 9999 !important;
+}
+
+/* Close button */
+.close-btn {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+/* Optional styling for input and button */
+#quantityInput {
+    margin: 10px 0;
+    padding: 5px;
+    width: 100%;
+    text-align: center;
+}
+
+#addToBasketButton {
+    background-color: #4CAF50;
+    color: white;
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+#addToBasketButton:hover {
+    background-color: #45a049;
+}
+
+/* Styling for basket icon */
+.basket-icon {
+    color: rgba(138, 90, 68, 0.9);  /* Color for the basket icon */
+    font-size: 20px;  /* Adjust icon size */
+    margin-right: 50px; /* Increase the space between the button and the icon */
+    display: flex;
+    align-items: center;
+}
+
+.basket-icon  {
+    font-size: 50px;  /* Set the size for the Font Awesome icon */
+}
+
+
